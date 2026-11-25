@@ -1,0 +1,51 @@
+// 1. Create an array of three names and display them using map().
+
+// 2. Create an array of five numbers and display them inside paragraph elements.
+
+// 3. Create an array of three fruits and display them inside li elements.
+
+// 4. Display a list of names using map() and give each element a unique key.
+
+// 5. Create an array of five cities and display them as a list.
+
+// 6. Create an array of objects containing three names and ages and display both values.
+
+// 7. Create an array of five products and display their names and prices.
+
+// 8. Create an array of objects containing three users with id and name properties and display their names.
+
+// 9. Use the id property as the key when displaying a list of users.
+
+// 10. Create an array of five programming languages and display them inside a list.
+
+// 11. Create an array of objects containing three events with id, name and location properties and display their information.
+
+// 12. Create an array of three objects containing name and completed properties and display their information.
+
+// 13. Display a list of products with their names and prices using map().
+
+// 14. Create a list of users and display their names and email addresses.
+
+// 15. Create an array of objects containing products with id, name and price and display each product inside a separate div.
+
+// 16. Create an array of tasks and display each task with a checkbox.
+
+// 17. Create a list of users and display "No users found" if the array is empty.
+
+// 18. Create an array of products and display their names and prices with a unique key for each product.
+
+// 19. Create a list of events containing id, title, date and location and display all event information.
+
+// 20. Create a component that displays a list of products with their names, prices and categories using map() and unique keys.
+
+// 21. Create a list of users and explain why each item needs a unique key.
+
+// 22. Create a list of users with unique IDs and use their IDs as keys instead of array indexes.
+
+// 23. Create an array of products and use filter() to display only products costing less than 50.
+
+// 24. Create a search input that filters a list of names based on what the user types.
+
+// 25. Create a list of tasks stored in state and add a new task using an input and button.
+
+// 26. Create a list of tasks stored in state and add a delete button to each task that removes it from the list.

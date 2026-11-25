@@ -1,0 +1,49 @@
+// 1. Create a form with a name input.
+
+// 2. Create a form with an email input.
+
+// 3. Create a form with name and email inputs.
+
+// 4. Create a form with name, email and password inputs.
+
+// 5. Create a state variable that stores the value of a name input.
+
+// 6. Create an email input that updates its state when the user types.
+
+// 7. Create a password input that displays its current value inside a paragraph.
+
+// 8. Create a form with a submit button that logs the entered name.
+
+// 9. Create a form with an email input and log the email when submitted.
+
+// 10. Prevent the default form submission behaviour using preventDefault().
+
+// 11. Create a form with name and email inputs and display their values in the console when submitted.
+
+// 12. Create a controlled input using value and onChange.
+
+// 13. Create a form with a select element containing three options and store the selected option in state.
+
+// 14. Create a form with a checkbox and store its checked value in state.
+
+// 15. Create a form with a textarea and display the entered text.
+
+// 16. Create a form with name and email inputs and clear both fields after submission.
+
+// 17. Create a form that displays an error message if the name input is empty when submitted.
+
+// 18. Create a form that checks whether the email input contains an @ symbol before submission.
+
+// 19. Create a form with name, email and password fields and display a success message after submission.
+
+// 20. Create a registration form with name, email, password, age and a checkbox for accepting terms and conditions. Store all values in state, validate the inputs and display a success message after submission.
+
+// 21. Create a form with name, email and age fields and store all values in one state object.
+
+// 22. Create a form that uses the name attribute to identify which input is being updated.
+
+// 23. Create a form with a checkbox and use checked to control its value.
+
+// 24. Create a form that displays individual validation error messages next to the corresponding inputs.
+
+// 25. Create a registration form that uses required, minLength and email validation.
