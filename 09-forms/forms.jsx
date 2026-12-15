@@ -1,6 +1,19 @@
 // 1. Create a form with a name input.
 
+function App() {
+  return (
+    <form>
+      <label>
+        Name:
+        <input type="text" name="name" />
+      </label>
+    </form>
+  );
+}
+
 // 2. Create a form with an email input.
+
+
 
 // 3. Create a form with name and email inputs.
 

@@ -1,80 +1,58 @@
-/**Create a button that logs "Button clicked" when clicked.
 
+import { useState } from "react";
 
+// 1. Create a button that logs "Button clicked" when clicked.
+const Button1 = () => {
+  const handleClick = () => {
+    console.log("Button clicked");
+  };
+  return <button onClick={handleClick}>Button 1</button>;
+};
 
-Create a button that logs your name.
+// 2. Create a button that logs your name.
 
+const Button2 = () {
+    const handleClick = () => {
+        console.log('Beniitta');
+    };
+    return <button onClick={handleClick}>Button</button>
+}
 
+// 3. Create a button that displays an alert.
 
-Create a button that displays an alert.
+// 4. Create a button that calls a separate function.
 
+// 5. Create two buttons with different click handlers.
 
+// 6. Create an input that logs its value when changed.
 
-Create a button that calls a separate function.
+// 7. Create an input that displays its current value in the console.
 
+// 8. Create a text input that logs the entered email.
 
+// 9. Create a select element that logs the selected option.
 
-Create two buttons with different click handlers.
+// 10. Create a checkbox that logs whether it is checked.
 
+// 11. Create a form with an email input.
 
+// 12. Prevent the default form submission behaviour.
 
-Create an input that logs its value when changed.
+// 13. Log the submitted email.
 
+// 14. Create a form with name and email fields.
 
+// 15. Create a submit button that calls a handler.
 
-Create an input that displays its current value in the console.
+// 16. Create a function that accepts a name parameter and logs a greeting.
 
+// 17. Pass a parameter to an event handler using an arrow function.
 
+// 18. Create a button that receives a number and logs the number.
 
-Create a text input that logs the entered email.
+// 19. Create a button that changes a message when clicked. Use state for the message.
 
-
-
-Create a select element that logs the selected option.
-
-
-
-Create a checkbox that logs whether it is checked.
-
-
-
-Create a form with an email input.
-
-
-
-Prevent the default form submission behaviour.
-
-
-
-Log the submitted email.
-
-
-
-Create a form with name and email fields.
-
-
-
-Create a submit button that calls a handler.
-
-
-
-Create a function that accepts a name parameter and logs a greeting.
-
-
-
-Pass a parameter to an event handler using an arrow function.
-
-
-
-Create a button that receives a number and logs the number.
-
-
-
-Create a button that changes a message when clicked. Use state for the message.
-
-
-
-Create a form that collects name, email and age and logs all three when submitted. */
+// 20. Create a form that collects name, email and age and logs all three when submitted.
 
 // 21. Create a button that receives an event object and logs the event.
 
