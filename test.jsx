@@ -4,7 +4,7 @@ function App() {
   return (
     <div>
       <h1>Hello</h1>
-      <p>Paragraph</p>
+      <p>Welcome</p>
     </div>
   );
 }
@@ -19,104 +19,106 @@ function App() {
 
 // 3. Create a component that includes another component.
 
-function Greeting() {
-  return <h2>Welcome</h2>;
+function App() {
+  return <Child />;
 }
 
-function App() {
-  return <Greeting />;
+function Child() {
+  return <p>Hello</p>;
 }
 
 // 4. Create a component that receives a name through props.
 
-function Greeting() {
-  return <h1>Hello {props.name}</h1>;
+function App() {
+  return <Child name="Anna" />;
 }
 
-function App() {
-  return <Greeting name="Anna" />;
+function Child({ name }) {
+  return <p>{name}</p>;
 }
 
 // 5. Create a reusable Card component that displays content using children.
 
-function Card({ children }) {
+function App() {
   return (
     <div>
-      <p>{props.name}</p>
-      <p>{props.age}</p>
+      <Child product="apple" />
+      <Child product="Mango" />
+    </div>
+  );
+}
+
+function Child({ product }) {
+  return (
+    <div>
+      <Card>
+        <ul>
+          <li>{product}</li>
+        </ul>
+      </Card>
     </div>
   );
 }
 
 //6. Create a counter with an increment button.
 
-import { useState } from "react";
-
 function App() {
-  const [count, setCount] = useEffect(0);
+  const [count, setCount] = useState(0);
 
   return (
     <div>
-      <button onClick={() => setCount(count + 1)}>Plus</button>
+      <button onClick={() => setCount(count + 1)}></button>
     </div>
   );
 }
 
 // 7. Create a counter with increase, decrease and reset buttons.
 
-import { useState } from "react";
-
 function App() {
-  const [count, setCount] = useEffect(0);
+  const [count, setCount] = useState(0);
 
   return (
     <div>
-      <button onClick={() => setCount(count + 1)}>plus</button>
-      <button onClick={() => setCount(count - 1)}>minus</button>
-      <button onClick={() => setCount(0)}>reset</button>
+      <button onClick={() => setCount(count + 1)}></button>
+      <button onClick={() => setCount(count - 1)}></button>
+      <button onClick={() => setCount(0)}></button>
     </div>
   );
 }
 
 // 8. Create a button that shows or hides text.
 
-import { useState } from "react";
-
 function App() {
-  const [text, setText] = useState("Hello");
+  const [visibility, setVisibility] = useState(true);
 
   return (
     <div>
-      <button onClick={() => setText("Welcome")}>{text}</button>
+      <button onClick={() => setVisibility(visibility ? false : true)}></button>
+      {visibility && <p>Hello</p>}
     </div>
   );
 }
 
 // 9. Create a button that changes the background colour.
 
-import { useState } from "react";
-
 function App() {
   const [color, setColor] = useState("white");
 
   return (
-    <div>
-      <div style={{ backgroundColor: color }}></div>
-      <button onClick={() => setColor("blue")}>Change color</button>
+    <div style={{ backgroundColor: color }}>
+      <button onClick={() => setBackground("blue")}></button>
     </div>
   );
 }
 
 // 10. Create a button that changes its text when clicked.
 
-import { useState } from "react";
-
 function App() {
-  const [text, setText] = useState("hello");
+  const [text, setText] = useState("Hello");
 
   return (
     <div>
-      <button onClick={() => setText("hello")}>{text}</button>
+      <button onClick={() => setText("Bye")}>{text}</button>
     </div>
   );
 }
@@ -124,26 +126,20 @@ function App() {
 // 11. Display an array of names using map().
 
 function App() {
-  const names = ["anna", "markus"];
+  const names = ["John", "Pekka"];
 
   return (
-    <ul>
-      {names.map((name) => (
-        <li key={name}>{name}</li>
+    <div>
+      {names.map(() => (
+        <p>{name}</p>
       ))}
-    </ul>
+    </div>
   );
 }
 
 // 12. Display only users older than 18 using filter().
 
 // 13. Create a component that displays different messages depending on a condition.
-
-function App() {
-  const isLoggedIn = true;
-
-  return <div>{isLoggedIn ? <h1>Welcome</h1> : <h1>Enter</h1>}</div>;
-}
 
 // 14. Create a simple todo list where users can add items.
 
@@ -159,31 +155,10 @@ function App() {
 
 // 20. Create a loading message while fetching API data.
 
-function App() {
-  const [users, setUsers] = useState([]);
 
   useEffect(() => {
-    fetch("")
-      .then((response) => response.json())
+    fetch("sdfgfhgj")
+      .then((response) => response.json)
       .then((data) => setUsers(data));
   });
-}
 
-function App() {
-  const [user, setUser] = useState([]);
-
-  useEffect(() => {
-    // runs code after component renders
-    fetch("adress") // sends request to api for data
-      .then((response) => response.json()) // converts response into javasscript data
-      .then((data) => setUser(data)); // saves the users to state
-  }, []); // depedence array runs only once when the component first renders
-
-  return (
-    <div>
-      {user.map((user) => (
-        <p key={user.id}>{user.name}</p>
-      ))}
-    </div> // map to display data and user name.
-  );
-}

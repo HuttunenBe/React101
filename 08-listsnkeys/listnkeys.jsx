@@ -1,12 +1,61 @@
 // 1. Create an array of three names and display them using map().
 
+function App() {
+  const names = ["Anna", "Erika", "Mika"];
+
+  return (
+    <div>
+      {names.map((name) => (
+        <p>{name}</p>
+      ))}
+    </div>
+  );
+}
+
 // 2. Create an array of five numbers and display them inside paragraph elements.
+
+function App() {
+  const array = [1, 3, 5, 6, 8];
+
+  return (
+    <div>
+      {array.map((num) => (
+        <p>{num}</p>
+      ))}
+    </div>
+  );
+}
 
 // 3. Create an array of three fruits and display them inside li elements.
 
+function app() {
+  const fruits = ["banana", "apple"];
+  return (
+    <div>
+      {fruits.map((fruit) => (
+        <li>{fruit}</li>
+      ))}
+    </div>
+  );
+}
+
 // 4. Display a list of names using map() and give each element a unique key.
 
+function App() {
+    const names = ['John', 'Pekka']
+
+    return (
+        <div>
+            {names.map((name) => (
+                <p key={index}>{name}</p>
+            ))}
+        </div>
+    )
+}
+
 // 5. Create an array of five cities and display them as a list.
+
+
 
 // 6. Create an array of objects containing three names and ages and display both values.
 

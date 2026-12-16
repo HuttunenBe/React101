@@ -9,19 +9,35 @@ const Button1 = () => {
   return <button onClick={handleClick}>Button 1</button>;
 };
 
+const Button = () => {
+    const handleClick = () => {
+        console.log('Button clicked')
+    }
+    return <button onClick={handleClick}></button>
+}
+
 // 2. Create a button that logs your name.
 
+function button() {
+    function handleClick() {
+        console.log('Beniitta')
+    }
+    return <button onClick={handleClick}>Click</button>
+}
 
 
 // 3. Create a button that displays an alert.
 
-function App() {
+function button() {
+    function handleClick() {
+        alert('Hello')
+    }
     return (
-        <div>
-            <button onClick = {() => alert('Hello')}></button>
-        </div>
+        <button onClick={handleClick}>Alert</button>
     )
 }
+
+
 
 
 // 4. Create a button that calls a separate function.

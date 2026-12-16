@@ -288,47 +288,58 @@ function Parent() {
     <Card>
       <h2>Hello</h2>
     </Card>
-  )
+  );
 }
-
 
 // Create a reusable Card component with different content.
 
 // Build a product listing with five products using props.*/
 
-
 function Parent() {
   return (
     <div>
-      <Product name = 'Apple'/>
-      <Product name = 'Onion' />
-      <Product name = 'garlic'/>
+      <Product name="Apple" />
+      <Product name="Onion" />
+      <Product name="garlic" />
     </div>
-  )
+  );
 }
 
-function Child({name}) {
+function Child({ name }) {
   return (
     <div>
       <p>{name}</p>
     </div>
-  )
+  );
 }
-
 
 function App() {
-  return (
-    <Product/>
-  )
+  return <Product />;
 }
 
-function child({name}) {
-  return (
-    <p>{name}</p>
-  )
+function child({ name }) {
+  return <p>{name}</p>;
 }
 
 // 21. Create a component that receives an object as a prop and displays its properties.
+
+function User({ user }) {
+  return (
+    <div>
+      <h2>{user.name}</h2>
+      <p>{user.age}</p>
+    </div>
+  );
+}
+
+function App() {
+  const user = {
+    name: 'Anna',
+    age: 25
+  }
+
+  return <User user={user} />
+}
 
 // 22. Pass an array of names as a prop and display the names using map().
 
@@ -347,3 +358,51 @@ function child({name}) {
 // 29. Create a reusable UserCard component and display three users with different information.
 
 // 30. Create a reusable ProductCard component that receives name, price, image and description as props.
+
+
+
+
+// 22. Create a Welcome component that receives a name as a prop.
+
+function Welcome({name}) {
+  return <p>{name}</p>
+}
+
+function App() {
+  return <Welcome name = 'Anna'/>
+  
+}
+
+// 23. Create a Greeting component that receives a message as a prop.
+
+function Child ({message}) {
+  return <p>{message}</p>
+}
+
+function App() {
+  return (
+    <Child message = 'Hello'/>
+  )
+}
+
+// 24. Create a User component that receives a name and age as props.
+
+// 25. Create a Product component that receives a product name as a prop.
+
+// 26. Create a Price component that receives a number as a prop.
+
+// 27. Create a Button component that receives text as a prop.
+
+// 28. Create a Title component that receives a title as a prop.
+
+// 29. Create a City component that receives a city name as a prop.
+
+// 30. Create a Person component that receives a name and country as props.
+
+// 31. Create a component that receives a number as a prop and displays it.
+
+// 32. Create a component that receives a boolean prop and displays "Yes" or "No".
+
+// 33. Create a component that receives a favouriteColour prop and displays it.
+
+// 34. Create a component that receives a username prop and displays "Welcome, [username]".

@@ -28,7 +28,25 @@ function App() {
 
 // 5. Create a button that increases the counter by 1.
 
+function App() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <button onCLick={() => setCount(count + 1)}></button>
+    </div>
+  );
+}
+
 // 6. Create a button that decreases the counter by 1.
+
+
+function App() {
+    
+}
+
+
+
 
 // 7. Create a button that resets the counter to 0.
 
