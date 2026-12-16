@@ -273,6 +273,8 @@ function Card() {
 
 // 31. Create a component that returns different JSX elements using a condition.
 
+
+
 // 32. Create a component that contains another component.
 
 // 33. Create a component that returns a heading, paragraph and unordered list inside a fragment.

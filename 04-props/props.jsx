@@ -296,6 +296,38 @@ function Parent() {
 
 // Build a product listing with five products using props.*/
 
+
+function Parent() {
+  return (
+    <div>
+      <Product name = 'Apple'/>
+      <Product name = 'Onion' />
+      <Product name = 'garlic'/>
+    </div>
+  )
+}
+
+function Child({name}) {
+  return (
+    <div>
+      <p>{name}</p>
+    </div>
+  )
+}
+
+
+function App() {
+  return (
+    <Product/>
+  )
+}
+
+function child({name}) {
+  return (
+    <p>{name}</p>
+  )
+}
+
 // 21. Create a component that receives an object as a prop and displays its properties.
 
 // 22. Pass an array of names as a prop and display the names using map().

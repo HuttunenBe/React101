@@ -1,16 +1,47 @@
 // 1. Import useState from React.
 
+import { useState } from "react";
+
 // 2. Create a state variable called message with the initial value "Hello".
+
+function App() {
+  const [message, setMessage] = useState("Hello");
+
+  return <h1>{message}</h1>;
+}
 
 // 3. Display a state variable inside an h1 element.
 
+function App() {
+  const [display, setDisplay] = useState("Hi");
+
+  return <h1>{display}</h1>;
+}
+
 // 4. Create a counter state with an initial value of 0.
+
+function App() {
+  const [count, setCount] = useState(0);
+
+  return <button onClick={() => setCount(count + 1)}></button>;
+}
 
 // 5. Create a button that increases the counter by 1.
 
 // 6. Create a button that decreases the counter by 1.
 
 // 7. Create a button that resets the counter to 0.
+
+function App() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <button onClick={() => setCount(count + 1)}></button>
+      <button onClick={() => setCount(count - 1)}></button>
+    </div>
+  );
+}
 
 // 8. Create two buttons that increase and decrease the counter.
 

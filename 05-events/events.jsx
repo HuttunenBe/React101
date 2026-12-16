@@ -11,22 +11,60 @@ const Button1 = () => {
 
 // 2. Create a button that logs your name.
 
-const Button2 = () {
-    const handleClick = () => {
-        console.log('Beniitta');
-    };
-    return <button onClick={handleClick}>Button</button>
-}
+
 
 // 3. Create a button that displays an alert.
 
+function App() {
+    return (
+        <div>
+            <button onClick = {() => alert('Hello')}></button>
+        </div>
+    )
+}
+
+
 // 4. Create a button that calls a separate function.
 
+function App() {
+    function alertClick() {
+        alert('hello')
+    }
+
+    return (
+        <div>
+            <button onClick={alertClick}>Click me</button>
+        </div>
+    )
+}
+
+
 // 5. Create two buttons with different click handlers.
+
+function App() {
+    function handleClick1() {
+        alert('Hello')
+    }
+
+    function handleClick2() {
+        alert('Hello')
+    }
+    return (
+        <div>
+            <button onClick={handleClick1}></button>
+            <button onClick={handleClick2}></button>
+        </div>
+    )
+}
+
 
 // 6. Create an input that logs its value when changed.
 
 // 7. Create an input that displays its current value in the console.
+
+function App() {
+    
+}
 
 // 8. Create a text input that logs the entered email.
 
