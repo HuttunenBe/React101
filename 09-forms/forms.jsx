@@ -13,13 +13,71 @@ function App() {
 
 // 2. Create a form with an email input.
 
-
+function App() {
+  return (
+    <label>
+      Email:
+      <input type="email"></input>
+    </label>
+  );
+}
 
 // 3. Create a form with name and email inputs.
 
+function App() {
+  return (
+    <div>
+      <label>
+        Name
+        <input type="text" name="name"></input>
+      </label>
+      <label>
+        <input type="email" name="email"></input>
+      </label>
+    </div>
+  );
+}
+
 // 4. Create a form with name, email and password inputs.
 
+function App() {
+  return (
+    <div>
+      <label>
+        Name
+        <input type="text" name="name"></input>
+      </label>
+      <label>
+        Email
+        <input type="email" name="email"></input>
+      </label>
+      <label>
+        Password
+        <input type="password" name="password"></input>
+      </label>
+    </div>
+  );
+}
+
 // 5. Create a state variable that stores the value of a name input.
+
+function App() {
+  const [name, setName] = useState("");
+
+  return (
+    <div>
+      <label>
+        Name
+        <input
+          type="text"
+          name="name"
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+        ></input>
+      </label>
+    </div>
+  );
+}
 
 // 6. Create an email input that updates its state when the user types.
 

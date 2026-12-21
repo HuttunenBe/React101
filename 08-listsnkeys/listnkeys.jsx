@@ -88,54 +88,117 @@ function App() {
   );
 }
 
-
-
-
-
 // 7. Create an array of five products and display their names and prices.
 
 function App() {
-    const products = [
+  const products = [
     { name: "Laptop", price: 800 },
     { name: "Phone", price: 500 },
     { name: "Headphones", price: 80 },
     { name: "Keyboard", price: 45 },
-    { name: "Mouse", price: 25 }
-];
-    return (
-        <div>
-            {products.map(({ name, price }) => (
-                <p key={index}>{name} and {price}</p>
-            ))}
-        </div>
-    )
+    { name: "Mouse", price: 25 },
+  ];
+  return (
+    <div>
+      {products.map(({ name, price }) => (
+        <p key={index}>
+          {name} and {price}
+        </p>
+      ))}
+    </div>
+  );
 }
 
 // 8. Create an array of objects containing three users with id and name properties and display their names.
 
 function App() {
-    const users = [
+  const users = [
     { id: 1, name: "John" },
     { id: 2, name: "Anna" },
-    { id: 3, name: "Peter" }
-    ];
+    { id: 3, name: "Peter" },
+  ];
+  return (
+    <div>
+      {users.map(({ id, name }) => (
+        <p key={id}>
+          {name} and {id}
+        </p>
+      ))}
+    </div>
+  );
+}
+
+// 9. Use the id property as the key when displaying a list of users.
+
+function App() {
+  const users = [
+    { id: 1, name: "Johanna" },
+    { id: 2, name: "Pia" },
+  ];
+
+  return (
+    <div>
+      {users.map((user) => (
+        <p key={user.id}>{user.name}</p>
+      ))}
+    </div>
+  );
+}
+
+// 10. Create an array of five programming languages and display them inside a list.
+
+function App() {
+  const languages = ["Java", "Typescript", "PHP"];
+
+  return (
+    <div>
+      <ul>
+        {languages.map((language, index) => (
+          <li key={index}>{language}</li>
+        ))}
+      </ul>{" "}
+    </div>
+  );
+}
+
+// 11. Create an array of objects containing three events with id, name and location properties and display their information.
+
+function App() {
+    const events = [
+        { id: 1, name: 'halloween', location: 'Helsinki' },
+        { id: 2, name: 'halloween', location: 'Helsinki' },
+        {id: 3, name: 'halloween', location: 'Helsinki'}
+    ]
+
     return (
         <div>
-            {users.map(({ id, name }) => (
-                <p key={index}>{name} and {id}</p>
-
+            {events.map(({ id, name, location }) => (
+                <p key={id}>{name}{location}</p>
             ))}
         </div>
     )
 }
 
-// 9. Use the id property as the key when displaying a list of users.
 
-// 10. Create an array of five programming languages and display them inside a list.
-
-// 11. Create an array of objects containing three events with id, name and location properties and display their information.
 
 // 12. Create an array of three objects containing name and completed properties and display their information.
+
+function App() {
+    const tasks = [
+        { id: 1, name: 'Learn React', completed: true },
+        { id: 2, name: 'Practice JavaScript', completed: false },
+        { id: 3, name: 'Build a project', completed: true }
+    ];
+
+    return (
+        <div>
+            {tasks.map(({id, name, completed}) => (
+                <p key={id}>{name}{completed}</p>
+))}
+        </div>
+    );
+}
+
 
 // 13. Display a list of products with their names and prices using map().
 
