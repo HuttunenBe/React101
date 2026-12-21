@@ -1,39 +1,55 @@
 // 1. Use useEffect to display "Component mounted" in the console when the component first loads.
 
-// 2. Create a counter and use useEffect to display the count in the console whenever it changes.
+useEffect(() => {
+    console.log('First')
+}, [])
 
-// 3. Create a name input and use useEffect to display the name in the console whenever it changes.
+// 1. Use useEffect to display "Hello" in the console when the component loads.
 
-// 4. Create a button that changes a message and use useEffect to display the new message in the console.
+useEffect(() => {
+    console.log('Hello')
+},[])
 
-// 5. Create an age state and use useEffect to display the age whenever it changes.
+// 2. Use useEffect to display "Welcome" in the console when the component loads.
 
-// 6. Create two counters and use useEffect to display a message only when the first counter changes.
+useEffect(() => {
+    console.log('Welcome')
+},[])
 
-// 7. Create a name state and use useEffect to display "Name changed" whenever the name changes.
+// 3. Create a counter and use useEffect to display the count in the console when it changes.
 
-// 8. Create a counter and use useEffect to display "Even number" whenever the count is even.
 
-// 9. Create a button that shows or hides text and use useEffect to display whether the text is visible.
 
-// 10. Create a search input and use useEffect to display the search text whenever it changes.
+// 4. Create a name state and use useEffect to display the name in the console when it changes.
 
-// 11. Fetch users from an API using useEffect and display their names.
+// 5. Create an age state and use useEffect to display the age in the console when it changes.
 
-// 12. Fetch posts from an API using useEffect and display their titles.
+// 6. Create a button that changes a message and use useEffect to display the message in the console.
 
-// 13. Fetch products from an API using useEffect and display their names and prices.
+// 7. Create a counter and use useEffect to display "Count changed" when the count changes.
 
-// 14. Fetch users from an API and display "Loading..." while the data is being fetched.
+// 8. Create a state called city and use useEffect to display the city in the console when it changes.
 
-// 15. Fetch users from an API and use try/catch to handle errors.
+// 9. Create a state called email and use useEffect to display the email in the console when it changes.
 
-// 16. Use useEffect and setInterval to update a counter every second.
+// 10. Create a button that changes the color state and use useEffect to display the new color in the console.
 
-// 17. Use useEffect to display the browser window width and update it when the window is resized.
+// 11. Create a counter and use useEffect to display "The counter is running" when the component loads.
 
-// 18. Create a counter that increases every second using setInterval inside useEffect. Remember to clean up the interval.
+// 12. Create a name state and use useEffect to display "Name updated" when the name changes.
 
-// 19. Create a search input and use useEffect to filter an array of names whenever the search text changes.
+// 13. Create a state called isLoggedIn and use useEffect to display its value in the console when it changes.
 
-// 20. Fetch users from an API using useEffect. Display a loading message, handle errors and show the users' names.
+// 14. Create a state called password and use useEffect to display "Password changed" when it changes. (Do not log the actual password.)
+
+// 15. Create a counter and use useEffect to display its value whenever you click the increase button.
+
+// 16. Create a state called country and use useEffect to display the country when it changes.
+
+// 17. Create a state called message and use useEffect to display "Message updated" when it changes.
+
+// 18. Create a counter and use useEffect to display the count only when the component first loads.
+
+// 19. Create a name state and use useEffect to display "Component updated" whenever the name changes.
+
+// 20. Create a counter and use two useEffect hooks. The first should display "Hello" when the component loads. The second should display the count whenever it changes.
