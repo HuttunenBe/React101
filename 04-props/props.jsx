@@ -1,12 +1,23 @@
 /*Create a User component that receives a name prop.*/
 
-function User({ name }) {
-  return <p>Hello, {name}!</p>;
+function App() {
+  return (
+    <div>
+      <User name = 'Anton'/>
+</div>
+  )
 }
 
-function App() {
-  return <User name="Anna" />;
+function User({name}) {
+  return (
+    <div>
+      <p>Name: {name}</p>
+    </div>
+
+  )
 }
+
+
 
 //Pass your name to the User component.
 
@@ -30,31 +41,33 @@ function App() {
 
 //Pass a favourite colour as a prop.
 
-function User({ color }) {
-  return <p>{color}</p>;
+function FavColor({color}) {
+  return (
+    <p>Favorite color: {color}</p>
+  )
 }
 
 function App() {
-  return <User color="pink" />;
+  return (
+    <FavColor color = 'blue'/>
+  )
 }
 
-function Color({ fav }) {
-  return <p>favorite color {fav}</p>;
-}
-
-function App() {
-  return <Color fav="yellow" />;
-}
 
 //Pass a number as a prop.
 
-function Number({ number }) {
-  return <p>Number {number}</p>;
+function Number({number}) {
+  return (
+    <p>{number}</p>
+  )
 }
 
 function App() {
-  return <Number number={20} />;
+  return (
+    <Number number={40} />
+  )
 }
+
 
 // Pass a boolean as a prop.
 
@@ -82,16 +95,18 @@ function User({ name, age }) {
 
 //Create a Product component receiving a name and price.
 
-function Product(name, price) {
+function App() {
   return (
-    <p>
-      name: {name} price: {price}
-    </p>
-  );
+    <Product name='TV' price={123} />
+  )
 }
 
-function App() {
-  return <Product name={"banana"} price={1} />;
+function Product({name, price}) {
+  return (
+    <div>
+      <p>{name} {price} </p>
+    </div>
+  )
 }
 
 //Create a Profile component receiving name, age and occupation.

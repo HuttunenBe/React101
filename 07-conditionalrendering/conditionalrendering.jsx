@@ -86,6 +86,17 @@ function App() {
 
 // 9. Create a button that toggles between displaying "Show message" and "Hide message" using state.
 
+function App() {
+    const [message, setMessage] = useState(false)
+   
+    return (
+        <div>
+           {}
+        </div>
+    )
+}
+
+
 // 10. Create a button that shows or hides a paragraph when clicked.
 
 // 11. Create a button that displays "Logged in" or "Logged out" depending on a boolean state.

@@ -28,12 +28,13 @@ function App() {
 
 // 3. Create an array of three fruits and display them inside li elements.
 
-function app() {
-  const fruits = ["banana", "apple"];
+function App() {
+  const array = ["banana", "apple", "mango"];
+
   return (
     <div>
-      {fruits.map((fruit) => (
-        <li>{fruit}</li>
+      {array.map((fruit) => (
+        <p>{fruit}</p>
       ))}
     </div>
   );
@@ -42,26 +43,91 @@ function app() {
 // 4. Display a list of names using map() and give each element a unique key.
 
 function App() {
-    const names = ['John', 'Pekka']
+  const names = ["John", "Pekka"];
 
+  return (
+    <div>
+      {names.map((name) => (
+        <p key={index}>{name}</p>
+      ))}
+    </div>
+  );
+}
+
+// 5. Create an array of five cities and display them as a list.
+
+function App() {
+  const array = ["Tokyo", "Oslo", "Madrid"];
+
+  return (
+    <div>
+      {array.map((name) => (
+        <p>{(array.key = { name })}</p>
+      ))}
+    </div>
+  );
+}
+
+// 6. Create an array of objects containing three names and ages and display both values.
+
+function App() {
+  const array = [
+    { name: "John", age: 12 },
+    { name: "Peter", age: 12 },
+    { name: "Anna", age: 22 },
+  ];
+
+  return (
+    <div>
+      {array.map(({ name, age }) => (
+        <p key={name}>
+          Name {name}Age{age}
+        </p>
+      ))}
+    </div>
+  );
+}
+
+
+
+
+
+// 7. Create an array of five products and display their names and prices.
+
+function App() {
+    const products = [
+    { name: "Laptop", price: 800 },
+    { name: "Phone", price: 500 },
+    { name: "Headphones", price: 80 },
+    { name: "Keyboard", price: 45 },
+    { name: "Mouse", price: 25 }
+];
     return (
         <div>
-            {names.map((name) => (
-                <p key={index}>{name}</p>
+            {products.map(({ name, price }) => (
+                <p key={index}>{name} and {price}</p>
             ))}
         </div>
     )
 }
 
-// 5. Create an array of five cities and display them as a list.
-
-
-
-// 6. Create an array of objects containing three names and ages and display both values.
-
-// 7. Create an array of five products and display their names and prices.
-
 // 8. Create an array of objects containing three users with id and name properties and display their names.
+
+function App() {
+    const users = [
+    { id: 1, name: "John" },
+    { id: 2, name: "Anna" },
+    { id: 3, name: "Peter" }
+    ];
+    return (
+        <div>
+            {users.map(({ id, name }) => (
+                <p key={index}>{name} and {id}</p>
+
+            ))}
+        </div>
+    )
+}
 
 // 9. Use the id property as the key when displaying a list of users.
 
