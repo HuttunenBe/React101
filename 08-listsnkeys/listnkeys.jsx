@@ -164,45 +164,95 @@ function App() {
 // 11. Create an array of objects containing three events with id, name and location properties and display their information.
 
 function App() {
-    const events = [
-        { id: 1, name: 'halloween', location: 'Helsinki' },
-        { id: 2, name: 'halloween', location: 'Helsinki' },
-        {id: 3, name: 'halloween', location: 'Helsinki'}
-    ]
+  const events = [
+    { id: 1, name: "halloween", location: "Helsinki" },
+    { id: 2, name: "halloween", location: "Helsinki" },
+    { id: 3, name: "halloween", location: "Helsinki" },
+  ];
 
-    return (
-        <div>
-            {events.map(({ id, name, location }) => (
-                <p key={id}>{name}{location}</p>
-            ))}
-        </div>
-    )
+  return (
+    <div>
+      {events.map(({ id, name, location }) => (
+        <p key={id}>
+          {name}
+          {location}
+        </p>
+      ))}
+    </div>
+  );
 }
-
-
 
 // 12. Create an array of three objects containing name and completed properties and display their information.
 
 function App() {
-    const tasks = [
-        { id: 1, name: 'Learn React', completed: true },
-        { id: 2, name: 'Practice JavaScript', completed: false },
-        { id: 3, name: 'Build a project', completed: true }
-    ];
+  const tasks = [
+    { id: 1, name: "Learn React", completed: true },
+    { id: 2, name: "Practice JavaScript", completed: false },
+    { id: 3, name: "Build a project", completed: true },
+  ];
 
-    return (
-        <div>
-            {tasks.map(({id, name, completed}) => (
-                <p key={id}>{name}{completed}</p>
-))}
-        </div>
-    );
+  return (
+    <div>
+      {tasks.map(({ id, name, completed }) => (
+        <p key={id}>
+          {name}
+          {completed}
+        </p>
+      ))}
+    </div>
+  );
 }
-
 
 // 13. Display a list of products with their names and prices using map().
 
+function App() {
+  const products = [
+    {
+      name: "apple",
+      price: 2,
+    },
+    {
+      name: "carrot",
+      price: 2,
+    },
+  ];
+
+  return (
+    <div>
+      {products.map((product, index) => (
+        <p key={index}>
+          {product.name}
+          {product.price}
+        </p>
+      ))}
+    </div>
+  );
+}
+
 // 14. Create a list of users and display their names and email addresses.
+
+function App() {
+  const users = [
+    {
+      name: "Anna",
+      email: "saoskps",
+    },
+    {
+      name: "Hanna",
+      email: "sddsdsdsf",
+    },
+  ];
+
+  return (
+    <div>
+      {users.map((users, index) => (
+        <p key={index}>
+          {users.name} - {users.email}
+        </p>
+      ))}
+    </div>
+  );
+}
 
 // 15. Create an array of objects containing products with id, name and price and display each product inside a separate div.
 
