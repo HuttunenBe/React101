@@ -111,6 +111,15 @@ function App() {
 
 // 8. Use Link to navigate from the Home page to the About page.
 
+function Home() {
+    return (
+        <div>
+            <h1>Welcome Home</h1>
+            <Link to="/about">Go to About</Link>
+        </div>
+    );
+}
+
 // 9. Add a button to the Home page that navigates to the Contact page using useNavigate.
 
 // 10. Create a NotFound page that displays "Page not found" for unknown URLs.

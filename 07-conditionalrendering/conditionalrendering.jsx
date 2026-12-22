@@ -99,15 +99,68 @@ function App() {
 
 // 10. Create a button that shows or hides a paragraph when clicked.
 
+function App() {
+    const [click, setClick] = useState(false) 
+
+
+    return (
+        <div>
+            <button onClick={() => setClick(!click)}></button>
+            <p>{click ? 'Hello' : ''}</p>
+        </div>
+    )
+}
+
 // 11. Create a button that displays "Logged in" or "Logged out" depending on a boolean state.
+
+function App() {
+    const [logged, setLogged] = useState(false)
+
+    return (
+        <div>
+            <button>{logged ? 'Logged in' : 'Logged out'}</button>
+        </div>
+    )
+}
 
 // 12. Create a variable called items and display "Your cart is empty" if the array has no items.
 
+const items = []
+
+const empty = items.length ===  0 ? '' : 'Your cart is empty' 
+
 // 13. Create a variable called temperature and display "Cold", "Warm" or "Hot" depending on its value.
+
+const temperature = 20
+const temperatureCheck = temperature < 15 ? 'cold' : temperature < 25 ? 'warm' : 'hot'
+
+
+
+
+
+
+
+
 
 // 14. Create a variable called password and display "Password is too short" if it contains fewer than 8 characters.
 
+const password = 'Hello'
+const passwordCheck = password.length < 8 ? 'Password too short' : ''
+
 // 15. Create a button that displays an error message when clicked and hides it when clicked again.
+
+
+function App() {
+
+    const [click, setClick] = useState(false)
+
+    return (
+        <div>
+            <button onClick={() => setClick(!click)}></button>
+            <p>{click ? 'error' : ''}</p>
+        </div>
+    )
+}
 
 // 16. Create a loading state that displays "Loading..." and then displays "Data loaded" when a button is clicked.
 
