@@ -60,46 +60,72 @@ function App() {
         <p key={todo.id}>{todo.title}</p>
       ))}
     </div>
-  )
+  );
 }
-
-
 
 // 4. Fetch users from https://jsonplaceholder.typicode.com/users.
 // Display the name and email of each user.
 
-
 function App() {
-  const [datas, setDatas] = useState([])
+  const [datas, setDatas] = useState([]);
 
   useEffect(() => {
-    axios 
-      .get("")
-    .then((response) => setDatas(response.data))
-
-  }, [])
+    axios.get("").then((response) => setDatas(response.data));
+  }, []);
 
   return (
     <div>
       {datas.map((details) => (
-        <p key={details.id}>{details.name}{details.email}</p>
-))}
+        <p key={details.id}>
+          {details.name}
+          {details.email}
+        </p>
+      ))}
     </div>
-  )
+  );
 }
-
-
-
 
 // 5. Fetch posts from https://jsonplaceholder.typicode.com/posts.
 // Display only the first 5 post titles.
 
 function App() {
-  
+  const [posts, setPosts] = useState([]);
+
+  useEffect(() => {
+    axios
+      .get("https://jsonplaceholder.typicode.com/posts")
+      .then((response) => setPosts(response.data));
+  }, []);
+
+  return (
+    <div>
+      {posts.slice(0, 5).map((post) => (
+        <p key={post.id}>{post.title}</p>
+      ))}
+    </div>
+  );
 }
 
 // 6. Fetch users from https://jsonplaceholder.typicode.com/users.
 // Display the users inside a list using map().
+
+function App() {
+  const [users, setUsers] = useState([]);
+
+  useEffect(() => {
+    axios
+      .get("https://jsonplaceholder.typicode.com/users")
+      .then((response) => setUsers(response.data));
+  }, []);
+
+  return (
+    <div>
+      {users.map((user) => (
+        <p key={user.id}>{user}</p>
+      ))}
+    </div>
+  );
+}
 
 // 7. Fetch users from https://jsonplaceholder.typicode.com/users.
 // Display a loading message while fetching the data.
@@ -153,61 +179,88 @@ export default Task1;
 // URL: https://jsonplaceholder.typicode.com/users
 // Data: { name: "Anna", email: "anna@test.com" }
 
-import axios from 'axios';
+import axios from "axios";
 
 async function addUser() {
-  const response = await axios.post(
-    'api', {
-      name: 'Anna',
-      email: 'Anna@email.com'
-    }
-  )
+  const response = await axios.post("api", {
+    name: "Anna",
+    email: "Anna@email.com",
+  });
 
-  console.log(response.data)
+  console.log(response.data);
 }
 
-addUser()
-
+addUser();
 
 // 2. Send a PUT request to update a user's name.
 // URL: https://jsonplaceholder.typicode.com/users/1
 // Data: { name: "John" }
 
 async function update() {
-  const response = await axios.put(
-    'api', {
-      name: 'John'
-    }
-  )
-  console.log(response.data)
+  const response = await axios.put("api", {
+    name: "John",
+  });
+  console.log(response.data);
 }
 
-update()
+update();
 
 // 3. Send a DELETE request to delete user 1.
 // URL: https://jsonplaceholder.typicode.com/users/1
 
-async function deleted () {
+async function deleted() {
   const response = await axios.delete(
-    'https://jsonplaceholder.typicode.com/users/1', {
-      
-    }
-  )
-  console.log(response.status)
+    "https://jsonplaceholder.typicode.com/users/1",
+    {},
+  );
+  console.log(response.status);
 }
-deleted()
+deleted();
 
 // 4. Send a POST request to create a new post.
 // URL: https://jsonplaceholder.typicode.com/posts
 // Data: { title: "Hello", body: "My first post", userId: 1 }
 
+async function create() {
+  const response = await axios.post(
+    "https://jsonplaceholder.typicode.com/posts",
+    {
+      title: "Hello",
+      body: "My first post",
+      userId: 1,
+    },
+  );
+  console.log(response.data);
+}
+
 // 5. Send a GET request to retrieve one user.
 // URL: https://jsonplaceholder.typicode.com/users/1
 
+async function retrieve() {
+  const response = await axios.get(
+    "https://jsonplaceholder.typicode.com/users/1",
+    {},
+  );
+  console.log(response.data);
+}
+
+retrieve();
 
 // 6. Send a POST request and display the response in the console.
 
+async function display() {
+  const response = await axios.post("", {
+    title: "Hello",
+    userId: 1,
+  });
+  console.log(response.data);
+}
+
+display()
+
 // 7. Check if an API response was successful using response.status.
+
+
 
 // 8. Use try/catch to handle an API request error.
 
@@ -215,7 +268,6 @@ deleted()
 // Display "Something went wrong" if it fails.
 
 // 10. Show a loading message while an API request is running.
-
 
 // 11. Create a button that sends a POST request when clicked.
 
@@ -238,4 +290,3 @@ deleted()
 // 19. Create a function called addUser that sends user data to an API.
 
 // 20. Create a function called deleteUser that deletes a user by ID.
-
