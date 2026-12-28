@@ -358,6 +358,8 @@ function App() {
 
 // 22. Pass an array of names as a prop and display the names using map().
 
+
+
 // 23. Pass an array of products as a prop and display their names and prices.
 
 // 24. Create a Button component that receives a disabled boolean prop.
