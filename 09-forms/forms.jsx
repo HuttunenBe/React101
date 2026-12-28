@@ -81,9 +81,52 @@ function App() {
 
 // 6. Create an email input that updates its state when the user types.
 
+function App() {
+  const [email, setEmail] = useState("");
+
+  return (
+    <div>
+      <label>
+        Email
+        <input
+          type="email"
+          name="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+        ></input>
+      </label>
+    </div>
+  );
+}
+
 // 7. Create a password input that displays its current value inside a paragraph.
 
+function App() {
+  const [password, setPassword] = useState("");
+
+  return (
+    <div>
+      <label>
+        Password
+        <input
+          type="password"
+          name="password"
+          value={password}
+          onChange={() => setPassword(e.target.value)}
+        />
+        <p>{password} </p>
+      </label>
+    </div>
+  );
+}
+
 // 8. Create a form with a submit button that logs the entered name.
+
+function App() {
+  const [name, setName] = useState(""
+    
+  )
+}
 
 // 9. Create a form with an email input and log the email when submitted.
 
